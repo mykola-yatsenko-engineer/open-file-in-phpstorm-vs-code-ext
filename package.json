@@ -1,0 +1,40 @@
+{
+  "name": "open-in-phpstorm",
+  "displayName": "Open in PHPStorm",
+  "description": "Open the current file in PHPStorm with a hotkey",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "openInPhpStorm.openFile",
+        "title": "Open in PHPStorm"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "openInPhpStorm.openFile",
+        "key": "ctrl+shift+o",
+        "mac": "cmd+shift+o",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  }
+}
